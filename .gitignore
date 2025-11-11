@@ -1,0 +1,64 @@
+# Node modules
+node_modules/
+server/node_modules/
+client/node_modules/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Environment files
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Build directories
+dist/
+build/
+out/
+.next/
+.cache/
+
+# Dependency directories
+bower_components/
+
+# Coverage / test output
+coverage/
+*.lcov
+
+# Temporary files
+.tmp/
+temp/
+*.tmp
+*.swp
+.DS_Store
+Thumbs.db
+
+# IDE / editor settings
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+
+# OS files
+ehthumbs.db
+Desktop.ini
+
+# Production artifacts
+*.tgz
+
+# TypeScript build
+*.tsbuildinfo
+
+# Optional lock files (if you don’t want to include them)
+# package-lock.json
+# yarn.lock
+# pnpm-lock.yaml
